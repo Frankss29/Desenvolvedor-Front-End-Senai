@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>Festa do Edu</h1>
+
+    <fieldset>
+        <legend>Segurança: qual sua idade?</legend>
+        <label for="idade">Idade</label>
+        <input type="number" id="idade" placeholder="Informe sua idade">
+        <button onclick="validar()" type="button">Validar</button>
+    </fieldset>
+
+    <div>
+        Resultado: <span id="resultado">?????</span>
+    </div>
+
+
+
+
+    <script>
+        // Festa do professor, só entra maiores de idade
+
+        function validar() {
+            
+            let idade = document.getElementById('idade').value;
+
+            if (idade >= 18) {//maior de idade, entra na festa
+                
+                document.getElementById('resultado').innerText = "Eba, bora pra festa!";
+
+            } else {//menor de idade, não entra na festa
+                
+                document.getElementById("resultado").innerText = "Você não tem idade suficiente para entrar na festa";
+            }
+        }//fim função
+
+
+
+    </script>
+</body>
+
+</html>

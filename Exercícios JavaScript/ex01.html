@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+//         Faça um programa que receba a idade de uma pessoa em anos e
+// imprima essa idade em: Meses, Dias, Horas, Minutos, Segundos.
+
+
+    //entrada
+        let idade = prompt("Digite sua idade");
+    
+    //processamento
+        let idadeEmMeses = idade * 12;
+        let idadeEmDias = idade * 365;
+        let idadeEmHoras = idadeEmDias * 24;
+        let idadeEmMinutos = idadeEmHoras * 60;
+        let idadeEmSegundos = idadeEmMinutos * 60;
+        
+    //saída
+        console.log("Sua idade em meses é " + idadeEmMeses + " meses");
+        console.log("Sua idade em dias é " + idadeEmDias + " dias");
+        console.log("Sua idade em horas é " + idadeEmHoras + " horas");
+        console.log("Sua idade em minutos é " + idadeEmMinutos + " minutos");
+        console.log("Sua idade em segundos é " + idadeEmSegundos + " segundos");
+    </script>
+</body>
+</html>

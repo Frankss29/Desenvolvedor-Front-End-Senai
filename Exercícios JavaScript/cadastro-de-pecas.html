@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <button onclick="cadastrarPecas()">Rodar Programa</button>
+
+    <script>
+        /** 
+         *  Cadastro de peças
+
+            A empresa Savinis, focada no desenvolvimento de software de alta performance, contratou você para realizar a programação de um sistema de cadastro de peças, que deverá atender os seguintes requisitos:
+                
+            A - Se a peça possuir um peso superior a 100gramas, pode cadastrar.
+
+            B - Dada a capacidade de cada caixa, caso a lista de peças seja superior a 10, imprima uma mensagem informando não ter capacidade suficiente.
+
+            C - Caso a peça tenha um nome com quantidade inferior a 3 caracteres, informe uma mensagem de erro.
+        */
+        function cadastrarPecas() {
+            // mensagem de boas vindas
+            console.log("Olá, seja bem vindo ao programa cadastro de peças");
+            let listaPecas = ['Vela de Ignição', 'PC', 'Miolo de Chave'];
+
+            // B
+            if(listaPecas.length >= 10) {
+                console.log("As peças não podem ser cadastradas. A quantidade de peças não cabe na caixa");
+            } else {
+
+                //cadastrar peças
+                for (let i = 0; i < listaPecas.length; i++) {
+                    console.log(" ");
+                    // console.log(" ");
+                    
+                    console.log("Cadastro da Peça" + (i+1) + ": " + listaPecas[i]);
+                    let pesoPeca = parseInt(prompt("Digite o peso da peça " + listaPecas[i]));
+                    
+                    // condição A
+                    if(pesoPeca > 100) {
+                        console.log("\tPeça muito pesada, não poderá ser cadastrada!");
+                        continue; //vai para a próxima peça
+                    } 
+
+                    // condição C
+                    if(listaPecas[i].length < 3){
+                        console.log("\tEsta peça não será cadastrada pois o número mínimo de caracteres é inferior a 3");
+                        continue;//vai para a próxima peça
+                    }
+
+                    console.log("\tStatus: Peça Cadastrada com Sucesso");
+                    
+                }
+            }
+
+        }
+    </script>
+
+</body>
+</html>

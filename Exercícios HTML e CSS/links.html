@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            padding-left: 40px;
+            padding-right: 40px;
+        }
+        .btn-topo {
+            /* posicionamento */
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+
+            /* bolinha */
+
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: brown;
+
+            /* centralizar o conteúdo */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .btn-topo a {
+            color: white;
+            text-decoration: none;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    
+    <div class="btn-topo">
+        <a href="#">Topo</a>
+    </div>
+
+
+    <h1>Utilização de Links</h1>
+    
+    <!-- 
+        MENU DA PÁGINA
+        LINKS EXTERNOS 
+    -->
+
+    <a href="https://br.yahoo.com/?p=us" target="_self">Yahoo</a>
+    <br>
+    <a href="https://www.bing.com/" target="_blank">Bing</a>
+    <br>
+    <a target="_blank" href="https://www.globo.com/">Globo</a>
+    <br>
+    <a href="https://www.r7.com/" target="_blank">R7</a>
+    <br>
+    <a href="https://www.tudogostoso.com.br/" target="_blank">Tudo Gostoso</a>
+    <br><br>
+
+
+    <!-- LINKS INTERNOS -->
+
+    <a href="#html">HTML</a> 
+    <br>
+    <a href="#css">CSS</a> 
+    <br>
+    <a href="#js">JavaScript</a> 
+    <br>
+    <a href="#logica">Lógica de Programação</a> 
+    <br>
+    <a href="#react">React</a> 
+    <br>
+    <a href="#react-native">React Native</a>
+    <br>
+    <a href="./imagens.html">Arquivo de Imagens</a>
+
+
+    <h2>Tecnologias Web</h2>
+    <p>As tecnologias mais utilizadas para programação Web</p>
+
+    <h3 id="html">HTML</h3>
+    <p>Criada pelo britânico Tim Berners-Lee, o acrônimo HTML significa HiperText Markup Language, traduzindo ao
+        português: Linguagem de Marcação de Hipertexto. O HTML é o componente básico da web, ele permite inserir o
+        conteúdo e estabelecer a estrutura básica de um website. Portanto, ele serve para dar significado e organizar as
+        informações de uma página na web. Sem isso, o navegador não saberia exibir textos como elementos ou carregar
+        imagens e outros conteúdos.
+
+        Os hipertextos são conjuntos de elementos conectados. Esses podem ser palavras, imagens, vídeos, documento, etc.
+        Quando conectados, formam uma rede de informações que permite a comunicação de dados, organizando conhecimentos
+        e guardando informações.
+
+        Ao visitar uma página simples na web, você pode perceber que existem diferentes distribuições e tamanhos para
+        títulos, parágrafos, imagens, vídeos e qualquer outro elemento. Essa estrutura é estabelecida através do HTML.
+        No inicio da web, era comum encontrar sites apenas contendo textos e imagens simples, com estrutura básica e sem
+        estilizações. Porém, nos dias atuais, muito dificilmente você encontrará sites que possuam apenas elementos
+        HTML. Portanto, podemos considerar o HTML o “esqueleto” da sua página.
+
+        Imagine então que além do esqueleto, é necessário ter o corpo. Para isso, temos então as linguagens CSS e o
+        JavaScript, que em conjunto com HTML, formam a base para todos os websites atuais. Veremos mais à frente o que
+        significam essas linguagens.</p>
+
+    <h3 id="css">CSS</h3>
+    <p>O CSS é uma linguagem de folhas de estilos que é utilizada para definir como os documentos escritos na linguagem
+        de marcação (HTML ou XML) devem ser apresentados em termos de formatação, de layout. Em um cenário ideal,
+        enquanto o HTML é usado para estruturar os conteúdos, o CSS é utilizado para formatá-los. Dessa forma há uma
+        enorme integração entre o HTML e o CSS.
+
+        No inicio da Internet, apenas o HTML era utilizado na elaboração das páginas Web, com o tempo e a necessidade de
+        mais alternativas de formatação dessas páginas, foram criadas novas tags e atributos de estilo no HTML para que
+        ele pudesse atender essas necessidades de layout, passando a cumprir tanto a função de estruturação quanto a de
+        apresentação. Porém, isto começou a criar um problema para os Web Designers pois não havia como definir um
+        padrão que se aplicasse a todas as páginas, qualquer alteração tinha que ser aplicada em cada uma delas,
+        tornando o desenvolvimento muito complexo principalmente em grandes portais.</p>
+
+    <h3 id="js">JavaScript</h3>
+    <p>JavaScript é uma linguagem de programação que permite a você implementar itens complexos em páginas web — toda vez que uma página da web faz mais do que simplesmente mostrar a você informação estática — mostrando conteúdo que se atualiza em um intervalo de tempo, mapas interativos ou gráficos 2D/3D animados, etc. — você pode apostar que o JavaScript provavelmente está envolvido. É a terceira camada do bolo das tecnologias padrões da web, duas das quais (HTML e CSS) nós falamos com muito mais detalhes em outras partes da Área de Aprendizado.
+
+
+
+        HTML é a linguagem de marcação que nós usamos para estruturar e dar significado para o nosso conteúdo web. Por exemplo, definindo parágrafos, cabeçalhos, tabelas de conteúdo, ou inserindo imagens e vídeos na página.
+        CSS é uma linguagem de regras de estilo que nós usamos para aplicar estilo ao nosso conteúdo HTML. Por exemplo, definindo cores de fundo e fontes, e posicionando nosso conteúdo em múltiplas colunas.
+        JavaScript é uma linguagem de programação que permite a você criar conteúdo que se atualiza dinamicamente, controlar múltimídias, imagens animadas, e tudo o mais que há de intessante. Ok, não tudo, mas é maravilhoso o que você pode efetuar com algumas linhas de código JavaScript.
+        As três camadas ficam muito bem uma em cima da outra. Vamos exemplificar com um simples bloco de texto. Nós podemos marcá-lo usando HTML para dar estrutura e propósito: </p>
+
+    <h3 id="logica">Lógica de Programação</h3>
+    <p>
+        Tudo o que fazemos segue uma sequência lógica.
+
+Na grande maioria das vezes, não nos damos conta disso, mas ao fazer uma análise do nosso cotidiano, podemos compreender como todas as nossas ações são consequência de uma cadeia de outras ações menores que nos levaram até uma atitude final.
+
+Quer ver?
+
+Vamos tomar como exemplo o café que tomamos de manhã.
+
+Quando perguntam como tomamos nosso café, a maioria de nós responde que, ao acordarmos, preparamos o café com auxílio de uma cafeteira elétrica, colocamos ele em uma caneca e o tomamos.
+
+Mas, ao destrinchar este processo, somos capazes de estipular uma sequência de passos que nos levaram ao ato final de beber este café. Esta sequência pode ser:
+
+Ao acordar, levanto da cama;
+Após levantar da cama, desço as escadas;
+Após descer as escadas, entro na cozinha;
+Após entrar na cozinha, pego o pó de café no armário;
+Após pegar o pó de café, o coloco dentro da cafeteira;
+Após colocar o pó na cafeteira, jogo água no compartimento específico;
+Após inserir todos os ingredientes na máquina, aperto o botão de ligar;
+Quando o café está pronto, pego a garrafa;
+Após pegar a garrafa, despejo o café dentro de uma caneca;
+Após colocar o café na caneca, bebo o café.
+Se detalharmos ainda mais este processo, é possível incluir mais passos dentro desta sequência.
+
+Não estamos acostumados a pensar desta maneira sobre nossas atividades cotidianas, mas, quando falamos de programação, estipular uma sequência de etapas é um procedimento muito importante e necessário, uma vez que, diferente de nós, seres humanos, os computadores não são capazes de prever nenhum comportamento.
+
+Quando queremos resolver um problema, desenvolver um software, criar um jogo ou executar qualquer ação por meio de um código, precisamos estipular quais passos o computador deverá seguir para chegar ao nosso objetivo final.
+
+À maneira de pensar logicamente para estipular sequências de passos para a resolução de um problema, damos o nome de lógica de programação; à sequência narrativa desses eventos, damos o nome de algoritmo.
+
+O que é lógica de programação?
+Lógica de programação é a organização coesa de uma sequência de instruções voltadas à resolução de um problema, ou à criação de um software ou aplicação.
+
+A lógica de programação é o conhecimento anterior a qualquer outro quando falamos em desenvolvimento web porque é a partir dele que os aprendizados posteriores, como por exemplo o das linguagens de programação, fará sentido.
+
+Cada linguagem tem suas próprias particularidades, como sua sintaxe, seus tipos de dados e sua orientação, mas a lógica por trás de todas é a mesma.
+Em outras palavras, dominar a lógica de programação é a porta de entrada para tornar-se um programador completo, seja em front-end ou em back-end.
+    </p>
+
+    <h3 id="react">React</h3>
+    <p>O desenvolvimento de sistemas e aplicativos está em constante evolução. Nesse exato momento, milhares de desenvolvedores estão criando frameworks, bibliotecas e ferramentas com o objetivo de ajudar outros desenvolvedores a atingir o máximo de eficiência possível.
+
+        Muitas vezes, essas tecnologias são concebidas dentro de grandes empresas, como projetos paralelos que buscam resolver gargalos internos das equipes técnicas.
+        
+        Algumas se tornam soluções tão interessantes que as companhias decidem compartilhá-las com o mundo.
+        
+        O React é um desses casos.
+        
+        O que é React?
+        Como definido por seus criadores, React é “uma biblioteca JavaScript declarativa, eficiente e flexível para a criação de interfaces de usuário (UI)”.
+        
+        Essa biblioteca surgiu em 2011, no Facebook, e passou a ser utilizada na interface do mural de notícias da rede social.
+        
+        No ano seguinte, passou a integrar também a área de tecnologia do Instagram e de várias outras ferramentas da empresa. Em 2013, o código foi aberto para a comunidade, o que colaborou para sua grande popularização.
+        
+        A imagem abaixo mostra uma comparação do uso do React em relação a outras tecnologias (Angular e Vue.js):</p>
+
+    <h3 id="react-native">React Native</h3>
+    <p>Se você já ouviu falar sobre o React, um framework para desenvolvimento de interfaces web, saiba que o React Native tem sim uma conexão com ele --- e que vai além do nome. O código produzido pelo React Native é semelhante ao React para web, já que o React serviu de base para a criação do React Native, framework para desenvolvimento de aplicativos multiplataforma criado, em 2015, pela equipe do Facebook sobre a licença MIT.
+
+        Hoje empresas de grande porte e com soluções focadas na melhor experiência possível para o usuário, como o Instagram, o Airbnb e a Uber também utilizam desenvolvimento em React Native para criação dos seus aplicativos mobile.
+        
+        A opção é muito interessante para quem quer desenvolver aplicações que precisam rodar tanto em iOS quanto em Android: a criação é simplificada, apesar de algumas adaptações,  qualquer sistema operacional pode ser utilizado para a construção (Windows, macOS ou Linux) e a performance dos produtos criados é acima da média. 
+        
+        Quer saber mais sobre o que é React Native, quais são as principais funcionalidades e vantagens operacionais dessa ferramenta? Neste post te contamos quais características estão levando à ampla adoção desse framework quando o assunto é aplicativo híbrido.
+        
+        Leia o conteúdo completo que preparamos sobre o tema.
+        
+        O que é React Native?
+        O React Native funciona como uma biblioteca e facilitador de recursos de JavaScript que possibilita o desenvolvimento de aplicações mobile, tanto para Android como para iOS.
+        
+        Antes do React Native já existiam algumas soluções híbridas tais como o Apache Cordova (open source), o Adobe PhoneGap (que utiliza o Cordova também) e o MobileFirst Platform Foundation da IBM. 
+        
+        Para soluções nativas, o profissional de desenvolvimento que precisava rodar uma aplicação para os dois sistemas operacionais tinha em mãos um projeto muito mais complexo, já que utilizava as linguagens específicas (Java para Android e Objective-C para iOS), além de não conseguir aproveitar quase nada entre os dois códigos.
+        
+        Essa sempre foi uma questão na hora de empresas aplicarem projetos de apps mobile, já que aumentavam o número de profissionais envolvidos e também os custos dos projetos. Também, muitas vezes, era preciso de uma equipe especializada em JavaScript e outra em Objective-C, fazendo com que aplicações fossem criadas em paralelo, já que os códigos não tinham correspondência. Nesse aspecto, o React Native veio para facilitar (e muito!) o desenvolvimento de aplicativos que devem rodar nos dois sistemas operacionais.
+        
+        Framework híbrido para desenvolvimento de apps mobile
+        Com o desafio de desenvolver um framework para aplicativos móveis multiplataforma (Android e iOS) em mãos, em 2015 a equipe interna do Facebook criou o React Native sobre a licença MIT. 
+        
+        Com a nova ferramenta, a criação de aplicativos mobile com utilização para iOS e Android foi facilitada, tempo foi poupado e recursos foram otimizados. E é assim que o framework se comporta no desenvolvimento e aplicação. 
+        
+        Com o tempo, além do uso interno nos aplicativos do guarda-chuva de marcas do Facebook, outras empresas aderiram ao framework e hoje ele vem ganhando a atenção de muitos desenvolvedores. 
+        
+        Não é à toa! Como todo o código desenvolvido em React Native utiliza apenas JavaScritpt, a curva de aprendizado dele é mais curta para profissionais que já estão acostumados a programar em JS para aplicações web. 
+        
+        Além disso, o código é convertido para linguagem nativa para os diferentes sistemas operacionais, o que torna os aplicativos desenvolvidos em React Native mais fluidos, rápidos, seguros e com integrações mais completas com outros aplicativos e funcionalidade dos aparelhos celulares.
+        
+        E a opção realmente oferece muitos recursos e funcionalidades interessantes: 
+        
+        Geração de código nativo;
+        Desenvolvimento utilizando componentes;
+        Utilização de plugins;
+        Live reload / Hot reloading.</p>
+        
+        
+        
+</body>
+
+</html>

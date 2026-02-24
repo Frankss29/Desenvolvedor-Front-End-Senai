@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciando com Formulários</title>
+</head>
+
+<body>
+    <h1>Cadastro >></h1>
+
+    <form action="" method="post">
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="nome">Nome</label>
+            <input name="nome" type="text" id="nome" placeholder="Digite seu nome" value="José Roberto">
+
+            <br>
+            <label for="">Idade</label>
+            <input name="idade" type="number" id="idade" step="2" min="0" max="10">
+
+            <img src="" alt="">
+            <br>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Informe seu e-mail">
+
+            <br>
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" placeholder="Sua Senha" name="senha">
+
+            <br>
+            <label for="estado">Estado</label>
+            <select name="estado" id="estado">
+                <option value="">Escolha</option>
+                <option value="am" selected>Amazonas</option>
+                <option value="ba">Bahia</option>
+                <option value="sp">São Paulo</option>
+            </select>
+        </fieldset>
+
+
+        <br>
+
+        <fieldset>
+            <legend>Escolhas Pessoais</legend>
+            <label for="">Sexo</label>
+            <input type="radio" name="sexo" value="masc">Masculino
+            <input type="radio" name="sexo" value="fem" checked>Feminino
+            <input type="radio" name="sexo" value="nif">Não Informado
+
+            <br>
+            <label for="">Hobbies:</label>
+            <input type="checkbox" name="hobbies[]" id="novela" value="novela">Assistir Novelas
+            <input type="checkbox" name="hobbies[]" id="game" value="game">Jogar Video Game
+            <input type="checkbox" name="hobbies[]" id="guitarra" value="guitarra">Tocar Guitarra
+        </fieldset>
+
+        <br><br>
+        <button type="submit">Cadastrar</button>
+    </form>
+</body>
+
+</html>
